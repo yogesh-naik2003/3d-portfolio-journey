@@ -1,3 +1,3 @@
-# Welcome to your Lovable project
+# Yogesh Naik Portfolio
 
-TODO: Document your project here
+Developer portfolio for Yogesh Naik.

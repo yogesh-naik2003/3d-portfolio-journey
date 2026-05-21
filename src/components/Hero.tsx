@@ -11,7 +11,7 @@ export const Hero = () => {
             Available for new projects
           </div>
           <h1 className="text-5xl md:text-7xl font-bold leading-[1.05] mb-6">
-            Hi, I'm <span className="text-gradient">Alex Carter</span>
+            Hi, I'm <span className="text-gradient">Yogesh Naik</span>
             <br />
             Full Stack
             <br />

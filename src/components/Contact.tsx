@@ -16,15 +16,15 @@ export const Contact = () => {
             Have a project in mind, or just want to say hi? My inbox is always open.
           </p>
           <a
-            href="mailto:hello@alexcarter.dev"
+            href="mailto:hello@yogeshnaik.dev"
             className="group inline-flex items-center gap-2 px-8 py-4 rounded-full font-medium text-primary-foreground bg-gradient-to-r from-primary to-accent shadow-glow hover:scale-105 transition-transform"
           >
-            hello@alexcarter.dev
+            hello@yogeshnaik.dev
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </a>
         </div>
         <footer className="mt-16 pt-8 border-t border-border/50 flex flex-wrap items-center justify-between gap-4 text-sm text-muted-foreground">
-          <p>© 2026 Alex Carter. Crafted with React & Three.js.</p>
+          <p>© 2026 Yogesh Naik. Crafted with React & Three.js.</p>
           <p className="font-mono">{"<built with love />"}</p>
         </footer>
       </div>
