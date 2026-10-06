@@ -128,3 +128,4 @@ Yogesh Naik
 
 - GitHub: https://github.com/yogesh-naik2003
 - Portfolio: https://dreamscape-dev-showcase.lovable.app
+- LinkedIn: https://linkedin.com/in/yogesh-naik2003
