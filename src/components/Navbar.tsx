@@ -7,7 +7,6 @@ const links = [
   { href: "#skills", label: "Skills" },
   { href: "#projects", label: "Projects" },
   { href: "#achievements", label: "Achievements" },
-  { href: "#contact", label: "Contact" },
 ];
 
 export const Navbar = () => {

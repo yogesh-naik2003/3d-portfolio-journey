@@ -1,38 +1,60 @@
-import { Trophy, Award, Code2, ShieldAlert, Cpu } from "lucide-react";
+import { Trophy, Globe, Users, Code2, Cloud, Sparkles, GraduationCap, GitBranch } from "lucide-react";
 
 const achievements = [
   {
-    title: "Active DSA Solver (200+ Solved)",
-    subtitle: "Data Structures & Algorithms",
-    icon: Code2,
-    desc: "Consistently solving medium-to-hard algorithmic challenges on LeetCode, with a core focus on optimization, graph theory, and dynamic programming.",
-    link: "https://leetcode.com",
-    badge: "Active"
+    title: "Global Nominee – NASA Space Apps Challenge",
+    subtitle: "NASA Space Apps Challenge",
+    icon: Globe,
+    desc: "Recognized as a Global Nominee at the NASA Space Apps Challenge for building Stellar Stories, an interactive space weather storytelling experience.",
+    badge: "Global Nominee",
   },
   {
-    title: "1st Place - National Hackathon",
-    subtitle: "Smart India Hackathon (SIH)",
+    title: "1st Place – Sparkathon 2026 Project Expo",
+    subtitle: "RR Institute of Technology",
     icon: Trophy,
-    desc: "Led a 6-member team to win the first prize of ₹1,00,000. Built 'ResqueAI', a real-time disaster response system using React, Node.js, and ML models.",
-    link: "#",
-    badge: "Winner"
+    desc: "Secured 1st Place in the Sparkathon 2026 Project Expo at RR Institute of Technology for engineering an impactful, full-stack technical solution.",
+    badge: "1st Place",
   },
   {
-    title: "AWS Certified Practitioner",
-    subtitle: "Amazon Web Services",
-    icon: Cpu,
-    desc: "Validated cloud architecture expertise, covering AWS EC2, S3, RDS, IAM, Lambda, DynamoDB, and cloud security compliance guidelines.",
-    link: "#",
-    badge: "Certified"
+    title: "Collaborative Technical & Hackathon Development",
+    subtitle: "Hackathons & Team Engineering",
+    icon: Users,
+    desc: "Participated in collaborative technical projects and hackathon-based software development activities, shipping end-to-end products under tight timelines.",
+    badge: "Collaborator",
+  },
+];
+
+const certifications = [
+  {
+    title: "Full Stack Web Development",
+    issuer: "Apna College",
+    icon: Code2,
+    badge: "Certified",
   },
   {
-    title: "Academic Excellence Scholarship",
-    subtitle: "University Rank 1",
-    icon: Award,
-    desc: "Awarded a 100% academic tuition fee waiver for ranking in the top 1% of the computer engineering cohort across consecutive semesters.",
-    link: "#",
-    badge: "Scholar"
-  }
+    title: "Data Structures and Algorithms in Java",
+    issuer: "Apna College / Udemy",
+    icon: GraduationCap,
+    badge: "Certified",
+  },
+  {
+    title: "Cloud Computing",
+    issuer: "IBM",
+    icon: Cloud,
+    badge: "Certified",
+  },
+  {
+    title: "Generative AI Workshop",
+    issuer: "Accurate Info Solutions",
+    icon: Sparkles,
+    badge: "Workshop",
+  },
+  {
+    title: "End-to-End DevOps: Code, Build, Test and Deploy",
+    issuer: "Smagj Enterprises",
+    icon: GitBranch,
+    badge: "3-Day Program",
+  },
 ];
 
 export const Achievements = () => {
@@ -40,13 +62,13 @@ export const Achievements = () => {
     <section id="achievements" className="relative py-24 md:py-32">
       <div className="container">
         <div className="max-w-2xl mb-16">
-          <p className="text-sm font-mono text-accent mb-3">// honors & algorithms</p>
+          <p className="text-sm font-mono text-accent mb-3">// honors & hackathons</p>
           <h2 className="text-4xl md:text-5xl font-bold">
             Key <span className="text-gradient">achievements</span>
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid md:grid-cols-3 gap-6 mb-20">
           {achievements.map((ach, idx) => (
             <div
               key={idx}
@@ -64,21 +86,39 @@ export const Achievements = () => {
 
                 <p className="text-xs font-mono text-accent mb-1">{ach.subtitle}</p>
                 <h3 className="text-xl font-bold mb-3">{ach.title}</h3>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-6">
+                <p className="text-muted-foreground text-sm leading-relaxed">
                   {ach.desc}
                 </p>
               </div>
+            </div>
+          ))}
+        </div>
 
-              {ach.link !== "#" && (
-                <a
-                  href={ach.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-primary transition-colors font-mono"
-                >
-                  Verify profile / credentials →
-                </a>
-              )}
+        <div className="max-w-2xl mb-12">
+          <p className="text-sm font-mono text-accent mb-3">// credentials</p>
+          <h3 className="text-3xl md:text-4xl font-bold">
+            <span className="text-gradient">Certifications</span>
+          </h3>
+        </div>
+
+        <div className="grid md:grid-cols-2 gap-6">
+          {certifications.map((cert, idx) => (
+            <div
+              key={idx}
+              className="group p-6 rounded-2xl glass bg-card-gradient hover:shadow-glow hover:-translate-y-1 transition-all duration-300 border border-border/50 flex items-center justify-between gap-4"
+            >
+              <div className="flex items-center gap-4">
+                <div className="w-12 h-12 shrink-0 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center group-hover:scale-110 transition-transform">
+                  <cert.icon className="w-6 h-6 text-primary-foreground" />
+                </div>
+                <div>
+                  <p className="text-xs font-mono text-accent mb-1">{cert.issuer}</p>
+                  <h4 className="text-lg font-bold">{cert.title}</h4>
+                </div>
+              </div>
+              <span className="px-3 py-1 shrink-0 rounded-full text-xs font-mono font-medium bg-primary/25 border border-primary/40 text-primary">
+                {cert.badge}
+              </span>
             </div>
           ))}
         </div>

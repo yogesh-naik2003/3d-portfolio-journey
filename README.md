@@ -1,80 +1,70 @@
 # Yogesh Naik Portfolio
 
-Personal developer portfolio for Yogesh Naik, built as a modern 3D portfolio showcase with React, TypeScript, Vite, Tailwind CSS, and Three.js.
+Personal developer portfolio for Yogesh Ganapati Naik, built with React, TypeScript, Vite, Tailwind CSS, and Three.js.
 
-Live site: https://dreamscape-dev-showcase.lovable.app
-
-GitHub: https://github.com/yogesh-naik2003
+- **Live site:** https://dreamscape-dev-showcase.lovable.app
+- **GitHub:** https://github.com/yogesh-naik2003
+- **LinkedIn:** https://linkedin.com/in/yogesh-naik2003
 
 ## Overview
 
-This portfolio presents Yogesh Naik's technical work, leadership experience, hackathon achievements, and selected GitHub projects in a recruiter-friendly format. The site includes a 3D hero section, responsive project cards, skills, achievements, experience timeline, and contact section.
+This portfolio showcases Yogesh Naik's full-stack engineering work, AI/ML projects, internship and leadership experience, certifications, and GitHub repositories in a clean, interactive interface.
 
-## Highlights
+### Key Features
 
-- Full-stack developer portfolio with an interactive 3D visual experience.
-- NASA Space Apps Challenge 2025 Global Nominee for `Stellar Stories: Space Weather Through the Eyes of Earthlings`.
-- National Smart India Hackathon winner for `ResqueAI`.
-- Technical leader for hackathon infrastructure, GitHub automation, repository provisioning, webhook workflows, and live leaderboard systems.
-- Featured real GitHub projects with source links and project descriptions.
+- **Hero & Resume Viewer:** Interactive 3D-tilt portrait card with floating status badges, social links, and an in-app **View Resume** modal displaying `public/resume.pdf` with download and close controls.
+- **About & Stats:** Academic background (`B.Tech CSE`, `8.80 CGPA`), core computer science focus, and key highlights.
+- **Experience Timeline:** Covers internships, AI/ML research, hackathon leadership, and technical community mentorship.
+- **Filterable Projects Showcase:** 13 projects organized with interactive category filters (`All`, `Full-Stack`, `AI / ML`, `Java & Systems`) and direct GitHub repository links.
+- **Achievements & Certifications:** Highlights hackathon wins, global nominations, and technical certifications.
 
-## Featured Projects
+## Projects Included
 
-### Hackathon GitWorkflow
-
-Full-stack hackathon operations platform that automates team registration, GitHub repository provisioning, collaborator invites, email notifications, and admin tracking dashboards.
-
-- Repository: https://github.com/yogesh-naik2003/HackathonGitworkflow
-- Demo: https://yogesh-naik2003.github.io/HackathonGitworkflow/
-- Stack: Node.js, Express, MongoDB, GitHub API, BullMQ, Docker
-
-### DevBurn AI Platform
-
-AI developer burnout prediction platform with a React dashboard, Flask REST API, JWT authentication, retraining endpoints, model diagnostics, and regression model comparison.
-
-- Repository: https://github.com/yogesh-naik2003/DevBurn-AI-Platform
-- Stack: React, Flask, Python, XGBoost, JWT, Docker
-
-### AI Legal Aid Ecosystem
-
-Legal assistance platform connecting clients and lawyers with authentication, profile management, direct messaging, case tracking, legal resources, and an AI assistant flow.
-
-- Repository: https://github.com/yogesh-naik2003/AI-Legal-Aid-Ecosystem
-- Stack: Flask, MySQL, Tailwind CSS, JavaScript, Three.js
-
-### Real-Time Online Voting System
-
-Secure Java election platform with voter registration, admin approval, one-vote enforcement, live results, audit logs, grievance handling, and report exports.
-
-- Repository: https://github.com/yogesh-naik2003/Real-Time-Online-Voting-System
-- Stack: Java, JSP, Servlets, MySQL, MongoDB, WebSockets
-
-### Stellar Stories
-
-NASA Space Apps Challenge 2025 Global Nominee project that turns space weather concepts into an interactive storytelling website with cinematic chapters on auroras, CMEs, and technology impacts.
-
-- Repository: https://github.com/yogesh-naik2003/Stellar-Stories-Space-Weather-Through-the-Eyes-of-Earthlings
-- Stack: HTML5, CSS3, JavaScript, NASA Space Apps, storytelling
+1. **Hackathon GitWorkflow** (`Full-Stack`) — https://github.com/yogesh-naik2003/HackathonGitworkflow
+2. **AI Legal Aid Ecosystem** (`AI / ML`) — https://github.com/yogesh-naik2003/AI-Legal-Aid-Ecosystem
+3. **DevBurn AI Platform** (`AI / ML`) — https://github.com/yogesh-naik2003/DevBurn-AI-Platform
+4. **ZONEX Meeting Platform** (`Full-Stack`) — https://github.com/yogesh-naik2003/ZONEX-MEETING-PLATFORM
+5. **MediVision AI** (`AI / ML`) — https://github.com/yogesh-naik2003/AV26-066
+6. **ModGPT** (`AI / ML`) — https://github.com/yogesh-naik2003/ModGPT
+7. **Zerodha Clone** (`Full-Stack`) — https://github.com/yogesh-naik2003/Zerodha-clone
+8. **Real-Time Online Voting System** (`Java & Systems`) — https://github.com/yogesh-naik2003/Real-Time-Online-Voting-System
+9. **Smart Water Management System** (`Java & Systems`) — https://github.com/yogesh-naik2003
+10. **FarmLog AI** (`AI / ML`) — https://github.com/yogesh-naik2003/Farming-management-system
+11. **Library Management System** (`Full-Stack`) — https://github.com/yogesh-naik2003/Library-Management-System
+12. **Python Snake Game** (`Java & Systems`) — https://github.com/yogesh-naik2003/Python-snake-game-
+13. **Stellar Stories** (`Full-Stack`) — https://github.com/yogesh-naik2003/Stellar-Stories-Space-Weather-Through-the-Eyes-of-Earthlings
 
 ## Experience Covered
 
-- Tech Leader, Advaya 2.0 National Level Hackathon
-- NASA Space Apps Global Nominee, 2025
-- Hackathon Lead and Developer, Independent / Dev Community
-- Technical Leader, University Coding Club
+- **Full Stack Java Development Intern** — Infosys Springboard (2026)
+- **AI & Machine Learning Project Experience** — NeuroAssist / Independent Research (2026)
+- **Tech Leader (Advaya 2.0)** — National Level Hackathon (April 2026)
+- **NASA Space Apps Global Nominee** — NASA International Space Apps Challenge (2025)
+- **Hackathon Lead & Developer** — Independent / Dev Community (Oct 2024 – Present)
+- **Technical Leader** — University Coding Club (July 2024 – Present)
+
+## Achievements & Certifications
+
+### Achievements
+- Global Nominee – NASA Space Apps Challenge
+- 1st Place – Sparkathon 2026 Project Expo, RR Institute of Technology
+- Collaborative Technical Projects & Hackathon-Based Software Development
+
+### Certifications
+- Full Stack Web Development – Apna College
+- Data Structures and Algorithms in Java – Apna College / Udemy
+- Cloud Computing – IBM
+- Generative AI Workshop – Accurate Info Solutions
+- End-to-End DevOps: Code, Build, Test and Deploy (3-Day Program) – Smagj Enterprises
 
 ## Tech Stack
 
-- React 18
-- TypeScript
+- React 18 & TypeScript
 - Vite
-- Tailwind CSS
-- shadcn/ui and Radix UI primitives
-- Three.js
-- React Three Fiber
-- React Router
-- TanStack Query
-- Lucide React icons
+- Tailwind CSS, shadcn/ui & Radix UI
+- Three.js & React Three Fiber
+- React Router & TanStack Query
+- Lucide React Icons
 
 ## Local Development
 
@@ -120,12 +110,12 @@ The portfolio is deployed on Lovable:
 
 https://dreamscape-dev-showcase.lovable.app
 
-If this repository is connected to Lovable, updates need to be pushed or synced to the connected source and then published/redeployed from Lovable.
+Push updates to `origin/main` on GitHub so Lovable stays synced and ready to publish.
 
 ## Author
 
-Yogesh Naik
+**Yogesh Ganapati Naik**
 
 - GitHub: https://github.com/yogesh-naik2003
-- Portfolio: https://dreamscape-dev-showcase.lovable.app
 - LinkedIn: https://linkedin.com/in/yogesh-naik2003
+- Portfolio: https://dreamscape-dev-showcase.lovable.app

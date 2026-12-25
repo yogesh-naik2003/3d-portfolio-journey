@@ -1,10 +1,9 @@
 import { BookOpen, Award, Code2, GraduationCap, ShieldCheck } from "lucide-react";
 
 const stats = [
-  { value: "8.80", label: "B.Tech CGPA" },
-  { value: "200+", label: "DSA Problems Solved" },
-  { value: "4+", label: "Capstone Projects" },
-  { value: "1st", label: "National Hackathon Winner" },
+  { category: "ACADEMIC PERFORMANCE", value: "8.80", label: "B.Tech CGPA" },
+  { category: "PROJECT EXPERIENCE", value: "4+", label: "Capstone Projects" },
+  { category: "ACHIEVEMENT", value: "1st", label: "Hackathon Project Expo Winner" },
 ];
 
 const features = [
@@ -32,10 +31,10 @@ export const About = () => {
         <div className="max-w-2xl mb-16">
           <p className="text-sm font-mono text-accent mb-3">// education & profile</p>
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
-            Pioneering digital solutions with <span className="text-gradient">strong fundamentals</span>
+            Engineering innovative digital solutions with <span className="text-gradient">strong technical foundations</span>
           </h2>
           <p className="text-lg text-muted-foreground">
-            I am a final-year Computer Science & Engineering undergraduate passionate about full-stack engineering, algorithms, and interactive systems. I blend theoretical rigor with hand-on development to build software that scales.
+            I’m a Computer Science & Engineering undergraduate passionate about full-stack development, problem-solving, and intelligent software systems. I combine strong computer science fundamentals with hands-on engineering to build scalable, responsive, and user-centric applications. From designing robust backend architectures to crafting engaging frontend experiences, I enjoy turning complex ideas into practical digital solutions while continuously exploring emerging technologies and refining my skills.
           </p>
         </div>
 
@@ -56,9 +55,10 @@ export const About = () => {
         </div>
 
         {/* Student Stats Section */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 p-8 rounded-2xl glass bg-card-gradient mb-16">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 p-8 rounded-2xl glass bg-card-gradient mb-16">
           {stats.map((s, i) => (
             <div key={i} className="text-center">
+              <div className="text-[11px] font-mono uppercase tracking-wider text-accent mb-2">{s.category}</div>
               <div className="text-4xl md:text-5xl font-bold text-gradient mb-2">{s.value}</div>
               <div className="text-sm text-muted-foreground">{s.label}</div>
             </div>

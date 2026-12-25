@@ -66,7 +66,7 @@ export const Contact = () => {
               <h4 className="text-sm font-semibold uppercase tracking-wider text-foreground">Connect</h4>
               <div className="flex gap-3">
                 {[
-                  { icon: Github, href: "https://github.com", label: "GitHub" },
+                  { icon: Github, href: "https://github.com/yogesh-naik2003", label: "GitHub" },
                   { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
                   { icon: Mail, href: "mailto:ynaik8187@gmail.com", label: "Email" },
                 ].map((social, i) => (

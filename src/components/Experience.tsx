@@ -2,6 +2,32 @@ import { Briefcase, Calendar, ArrowUpRight, GraduationCap } from "lucide-react";
 
 const items = [
   {
+    role: "Full Stack Java Development Intern",
+    company: "Infosys Springboard",
+    period: "2026",
+    type: "Internship",
+    description: [
+      "Completed an intensive Full Stack Java Development internship program through Infosys Springboard.",
+      "Built end-to-end Java web applications using Core Java, JSP, Servlets, and RESTful backend services.",
+      "Designed and integrated relational and NoSQL database schemas (MySQL & MongoDB) with secure authentication and CRUD workflows.",
+      "Collaborated on responsive frontend interfaces and real-time features following clean software engineering practices."
+    ],
+    skills: ["Java", "JSP & Servlets", "Spring Boot", "MySQL", "MongoDB", "REST APIs", "Full-Stack Dev"]
+  },
+  {
+    role: "AI & Machine Learning Project Experience",
+    company: "NeuroAssist / Independent Research",
+    period: "2026",
+    type: "AI / ML",
+    description: [
+      "Developed AI/ML-based solutions involving computer vision and deep learning.",
+      "Worked on NeuroAssist, an AI-powered ASD screening project using facial images and videos.",
+      "Conducted data preprocessing, model training, and performance evaluation.",
+      "Explored multimodal deep learning approaches for intelligent screening and analysis."
+    ],
+    skills: ["Python", "TensorFlow", "PyTorch", "OpenCV", "NumPy", "Pandas"]
+  },
+  {
     role: "Tech Leader (Advaya 2.0)",
     company: "National Level Hackathon",
     period: "April 2026",
